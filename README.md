@@ -16,7 +16,7 @@ Run `dart format .`, `flutter analyze`, and `flutter test` from the project root
 
 Passwords are stored as salted SHA-256 hashes for this educational, offline prototype. Local-only authentication is not a substitute for production server-side authentication; use a vetted password KDF and a secure backend for production.
 
-database - Daniel
+database - Grish
 design - Simon
-screens - Grish
+screens - Daniel
 rest - Martin
